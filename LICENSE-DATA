@@ -1,0 +1,22 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Isaque Santana Copque
+
+The data files in this repository (everything under resultados/) are licensed under
+the Creative Commons Attribution 4.0 International License.
+
+You are free to share (copy and redistribute the material in any medium or format)
+and adapt (remix, transform, and build upon the material) for any purpose, even
+commercially, under the following terms: you must give appropriate credit, provide a
+link to the license, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Attribution to the source data
+------------------------------
+These files are derived from the CASAS smart home datasets (households HH113 and
+HH115), which are distributed under the same license (CC BY 4.0) in the CASAS
+community on Zenodo (https://zenodo.org/communities/casas). Anyone reusing these
+files must also credit the CASAS dataset, following the citation given in its
+Zenodo record, in addition to crediting this work.
